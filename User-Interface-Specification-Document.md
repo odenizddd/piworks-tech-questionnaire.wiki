@@ -19,6 +19,8 @@ Displays the following details about users.
 * Email
 * Enabled/Disable State
 
+Following functionalities should be supported:
+
 * Users can be sorted by a column by clicking on that columns name.
 * Users can be filtered according to the properties of a column by clicking to the filter icon next to the column name.
 * User details can be edited by clicking on a row, which populates the new user form with that row's details.
