@@ -60,7 +60,7 @@ This form allows creating or updating the following user details:
 * When filter icon is clicked, a text field appears and users are filtered by the input of this field.
 * When hide disabled users button is clicked, only enable users are shown.
 
-### 3.5 Validation
+### 3.5 Validation
 
 * All fields in the new user form are required.
 * Email should be validated to be in the proper format.
