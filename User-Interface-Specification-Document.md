@@ -14,10 +14,10 @@ User Management Screen allows system administrators to add, update and view user
 ### 2.2 User List Table
 Displays the following details about users.
 
-1. User ID
-2. Username
-3. Email
-4. Enabled/Disable State
+* User ID
+* Username
+* Email
+* Enabled/Disable State
 
 * Users can be sorted by a column by clicking on that columns name.
 * Users can be filtered according to the properties of a column by clicking to the filter icon next to the column name.
