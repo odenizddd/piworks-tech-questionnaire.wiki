@@ -11,7 +11,7 @@ User Management Screen allows system administrators to add, update and view user
 * Save User Button: Saves the user details in the new user form.
 * Hide Disabled Users Button: When checked hides disabled users in the user list.
 
-### User List Table
+### 2.2 User List Table
 Displays the following details about users.
 
 1. User ID
@@ -19,6 +19,20 @@ Displays the following details about users.
 3. Email
 4. Enabled/Disable State
 
-* When a column name is clicked in the user list table, users should be sorted by that column.
+* Users can be sorted by a column by clicking on that columns name.
+* Users can be filtered according to the properties of a column by clicking to the filter icon next to the column name.
+* User details can be edited by clicking on a row, which populates the new user form with that row's details.
+
+### 2.3 New User Form
+
+This form allows creating or updating the following user details:
+
+* Username: Text Field
+* Display Name: Text Field
+* Phone: Text Field
+* Email: Text Field
+* User Roles: Dropdown Menu
+  * Options: Guest, Admin, SuperAdmin
+* Enabled: Checkbox
 
 
