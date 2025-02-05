@@ -37,4 +37,32 @@ This form allows creating or updating the following user details:
   * Options: Guest, Admin, SuperAdmin
 * Enabled: Checkbox
 
+## Page Behavior
 
+### 3.1 Initial State
+
+* User list table displays the existing users.
+* New user form is empty.
+* Hide disabled users button is unchecked.
+
+### 3.2 Adding a New User
+
+* When new user button is clicked, new user form is emptied.
+* When save user button is clicked all the fields are validated. If any field has improper form, inform the user. If every field is properly formatted, create a new user and show a success message.
+
+### 3.3 Update an Existing User
+
+* When a row is clicked in the user list table, populate new user form with the details of that user.
+* When save user button is clicked, validate details and save the new user.
+
+### 3.4 Filter Users
+
+* When filter icon is clicked, a text field appears and users are filtered by the input of this field.
+* When hide disabled users button is clicked, only enable users are shown.
+
+### 3.5 Validation
+
+* All fields in the new user form are required.
+* Email should be validated to be in the proper format.
+* At least one user role should be selected. Multiple selections are allowed.
+* Appropriate error messages should be shown if validation fails.
